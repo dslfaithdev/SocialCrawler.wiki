@@ -1,0 +1,1 @@
+git fetch --all&& git reset --hard origin/master && git submodule init && git submodule update && git submodule status
